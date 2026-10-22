@@ -14,22 +14,22 @@
     "deploy:address": "cd pages-proxy && wrangler pages deploy --branch main"
   },
   "dependencies": {
-    "@opennextjs/cloudflare": "1.20.7",
-    "next": "^16.3.6",
-    "posthog-js": "^1.434.15",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "@opennextjs/cloudflare": "1.20.13",
+    "next": "^16.4.2",
+    "posthog-js": "^1.438.14",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.3",
-    "@types/node": "^24",
+    "@types/node": "^24.19.2",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
-    "eslint": "^9",
-    "eslint-config-next": "^16.3.6",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.4.2",
     "tailwindcss": "^4.3.3",
-    "typescript": "^5.9",
-    "wrangler": "^4.146.0"
+    "typescript": "^5.9.3",
+    "wrangler": "^4.151.3"
   },
   "trustedDependencies": [
     "unrs-resolver"
